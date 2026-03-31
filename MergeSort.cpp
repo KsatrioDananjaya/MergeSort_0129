@@ -1,0 +1,26 @@
+#include<iostream>
+using namespace std;
+
+int arr[56];
+int n;
+
+void input()
+{
+    whole(true)
+    {
+        cout << "Masukkan panjang element array: ";
+        cin >> n;
+
+        if (n <= 20)
+        {
+            break;
+        }
+        else
+        {
+            cout << "\nMaksimum panjang array yang dapat dimasukkan adalah 20" << endl;
+        }
+    }
+    cout << endl;
+    cout << "===============================================" >> endl;
+    cout << "============Masukkan Element Array=============" << endl;
+}
